@@ -1,6 +1,6 @@
 ## ### Casos de uso CRUD usuário
 
-****Cadastrar usuário
+**Cadastrar usuário**
 Fluxo principal
 - Usuário deve fazer login no sistema e possuir um perfil de moderador/administrador.
 - Usuário deve acessar a página inicial e clicar no ícone “cadastrar usuário”.
@@ -9,11 +9,11 @@ Fluxo principal
 - O sistema validará os dados e salvará o novo usuário no banco de dados.
 - Uma mensagem será emitida dizendo que a operação foi concluída com sucesso.
 
-****Fluxos alternativo.
+**Fluxos alternativo.**
 - Caso o cliente esqueça um campo, o sistema não permitirá que o novo usuário seja salvo.
 - Caso um campo exija um determinado formato de dados e os dados inseridos não forem de acordo, o sistema não permitirá que o usuário permaneça dos dados.
 
-****Deletar usuário
+**Deletar usuário**
 Fluxo principal
 -  Usuário deve fazer login no sistema e possuir um perfil de moderador/administrador.
 - Usuário deve acessar a página inicial e clicar no ícone “deletar usuário”.
@@ -25,7 +25,7 @@ Fluxo alternativo
 - Usuário deve acessar a página inicial e clicar no ícone “deletar usuário”.
 - Caso o usuário deseje deletar um outro usuário com um nível maior que o seu, uma mensagem será mostrada dizendo que não é possível a exclusão do usuário desejado.
 
-****Alterar usuário
+**Alterar usuário**
 Fluxo principal
 -  Usuário deve fazer login no sistema e possuir um perfil de moderador/administrador. 
 - Usuário deve acessar a página inicial e clicar no ícone “alterar usuário”.
@@ -48,7 +48,7 @@ Fluxo alternativo
 					
 ## Casos de uso registro de cliente
 
-****Registro de cliente
+**Registro de cliente**
 Fluxo principal
 - Cliente deverá acessar a página principal dos classificados e clicar em registrar-se.
 - A página de registro abrirá com os campos de nome, endereço, telefone, email e senha.
@@ -62,7 +62,7 @@ Fluxo alternativo
 
 
 ## Casos de uso CRUD anúncios
-****Cadastrar  anúncios
+**Cadastrar  anúncios**
 Fluxo principal
 - O usuário deve efetuar o login no sistema e clicar no ícone “meus anúncios”.
 - O usuário deverá clicar no ícone “cadastrar anúncio”.
@@ -77,7 +77,7 @@ Fluxo alternativo
 - O sistema irá direcionar o usuário para uma página que contém os campos do anúncio que deverão ser todos preenchidos.
 - Caso algum campo não tenha sido preenchido e o usuário clicar no ícone “submeter”, o sistema mostrará uma mensagem dizendo que todos os itens devem ser preenchidos e não permitirá que o usuário avance.
 
-****Deletar anúncio
+**Deletar anúncio**
 Fluxo principal
 - O usuário deve efetuar o login no sistema e clicar no ícone meus anúncios.
 - O usuário deverá clicar no ícone “deletar anúncio”.
@@ -85,7 +85,7 @@ Fluxo principal
 - O usuário deverá clicar no ícone “deletar” ao lado do anúncio.
 - O sistema mostrará uma mensagem dizendo que o anúncio foi deletado com sucesso.
 
-****Alterar anúncio
+**Alterar anúncio**
 Fluxo principal
 - O usuário deve efetuar o login no sistema e clicar no ícone “meus anúncios”.
 - O usuário deverá clicar no ícone “alterar anúncio”.
@@ -110,20 +110,20 @@ O usuário administrador irá se logar no sistema.
 Ele entrará na pagina de administração do sistema e na pagina de categorias.
 Ele verá as categorias.
 
-****Criação de categorias
+**Criação de categorias**
 Ele poderá adicionar uma nova categoria, clicando em “Nova”
 Ele preencherá os dados
 O sistema irá validar os dados e irá criar ou rejeitar a categoria
 Caso a categoria seja rejeita, o sistema mostrará o porquê.
 
-****Alterar Categoria
+**Alterar Categoria**
 O administrador irá escolher uma categoria, e clicar nela.
 Uma página se abrirá com os campos preenchidos com as informações atuais.
 O administrador irá alterar as informações que deseja e irá clicar em salvar.
 O sistema validará as informações e irá gravar ou rejeitar as alterações
 Caso as alterações sejam rejeitadas, o sistema mostrará o porquê.
 
-****Deletar Categoria
+**Deletar Categoria**
 O administrador irá escolher a categoria
 Ele irá escolher a opção deletar categoria.
 O sistema irá mover os produtos daquela categoria para uma categoria temporária.
